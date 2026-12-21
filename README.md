@@ -5,146 +5,107 @@
   <img src="./ascii.svg" alt="Akkenapally Ruthwik Reddy — self-typing ASCII portrait" />
 </picture>
 
-<img src="./stats.svg" alt="Contributions in the last year" />
+<br />
 
-[ruthwikreddy.live](https://ruthwikreddy.live/) &nbsp;·&nbsp;
-[github](https://github.com/ruthwwikreddy) &nbsp;·&nbsp;
-[instagram](https://www.instagram.com/ruthwwikreddy/) &nbsp;·&nbsp;
-[linkedin](https://www.linkedin.com/in/ruthwwikreddy/) &nbsp;·&nbsp;
-[x](https://x.com/_ruthwikreddy_)
+<h3>Akkenapally Ruthwik Reddy</h3>
+
+<sub>
+  Student &amp; full-stack developer · Hyderabad, India
+</sub>
+
+<br /><br />
+
+<a href="https://ruthwikreddy.live/"><code>ruthwikreddy.live</code></a> &nbsp;·&nbsp;
+<a href="https://github.com/ruthwwikreddy"><code>github</code></a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/ruthwwikreddy/"><code>linkedin</code></a> &nbsp;·&nbsp;
+<a href="https://x.com/_ruthwikreddy_"><code>x</code></a> &nbsp;·&nbsp;
+<a href="https://www.instagram.com/ruthwwikreddy/"><code>instagram</code></a>
 
 </div>
 
-<img src="./hd-about.svg" width="620" alt="about" />
+<br />
 
-> Full-stack developer and high school student from Hyderabad, India.<br>
-> Building products at the intersection of software, AI, and design.
+### Overview
 
-I enjoy taking ideas from a blank canvas to production — designing,
-building, deploying, and iterating. Currently focused on healthcare,
-education, event technology, and developer tools.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Background</strong><br /><br />
+      High school student and developer based in Hyderabad. I enjoy taking ideas from an empty repository to production—designing, shipping, and iterating on software in the open.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Current Focus</strong><br /><br />
+      · Healthcare, education &amp; event tooling<br />
+      · Real-time systems &amp; interactive interfaces<br />
+      · Practical AI workflows &amp; developer tools
+    </td>
+  </tr>
+</table>
 
-Outside of projects, I spend time exploring real-time systems,
-interactive interfaces, AI workflows, and scalable web applications.
+<br />
 
-<img src="./hd-stack.svg" width="620" alt="stack" />
+### Projects
 
-<samp>typescript &nbsp; javascript &nbsp; python &nbsp; react &nbsp; next.js &nbsp; node.js &nbsp; firebase &nbsp; supabase &nbsp; tailwind &nbsp; git</samp>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/ruthwwikreddy/medilink">MediLink</a></strong><br />
+      <sub><samp>React · TypeScript · Firebase</samp></sub><br /><br />
+      Digital medical records, emergency profiles, and QR-based medical identification.
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/ruthwwikreddy/sat">SAT</a></strong><br />
+      <sub><samp>React · TypeScript · AI</samp></sub><br /><br />
+      Adaptive SAT preparation with performance analytics and personalized study plans.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/ruthwwikreddy/gathrly">Gathrly</a></strong><br />
+      <sub><samp>Next.js · Firebase · Razorpay</samp></sub><br /><br />
+      Event platform for registrations, Razorpay payments, QR check-ins, and organizer dashboards.
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/ruthwwikreddy/WorkScape">WorkScape</a></strong><br />
+      <sub><samp>TypeScript · React</samp></sub><br /><br />
+      Minimal workspace built for focused task management and daily planning.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/ruthwwikreddy/brain">Brain</a></strong><br />
+      <sub><samp>TypeScript</samp></sub><br /><br />
+      Personal knowledge base for notes, ideas, experiments, and technical research.
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/ruthwwikreddy?tab=repositories">More on GitHub →</a></strong><br />
+      <sub><samp>Archive &amp; Experiments</samp></sub><br /><br />
+      Smaller utilities, prototypes, and work in progress across my public repositories.
+    </td>
+  </tr>
+</table>
 
-<img src="./hd-projects.svg" width="620" alt="projects" />
+<br />
 
-**[MediLink](https://github.com/ruthwwikreddy/medilink)** &nbsp;·&nbsp;
-<samp>React &nbsp;·&nbsp; Firebase &nbsp;·&nbsp; TypeScript</samp><br>
-Healthcare platform with digital medical records, emergency profiles,
-and QR-powered medical identification.
+### Stack
 
-**[SAT](https://github.com/ruthwwikreddy/sat)** &nbsp;·&nbsp;
-<samp>React &nbsp;·&nbsp; TypeScript &nbsp;·&nbsp; AI</samp><br>
-AI-powered SAT preparation platform with adaptive practice,
-analytics, and personalized study plans.
+| Layer | Technologies |
+| :--- | :--- |
+| **Languages** | <kbd>TypeScript</kbd> <kbd>JavaScript</kbd> <kbd>Python</kbd> |
+| **Frontend** | <kbd>React</kbd> <kbd>Next.js</kbd> <kbd>Tailwind CSS</kbd> |
+| **Backend & Data** | <kbd>Node.js</kbd> <kbd>Firebase</kbd> <kbd>Supabase</kbd> |
+| **Tooling** | <kbd>Git</kbd> |
 
-**[Gathrly](https://github.com/ruthwwikreddy/gathrly)** &nbsp;·&nbsp;
-<samp>Next.js &nbsp;·&nbsp; Firebase &nbsp;·&nbsp; Razorpay</samp><br>
-Event technology platform for registrations, payments, QR check-ins,
-and organizer dashboards.
+<br />
 
-**[WorkScape](https://github.com/ruthwwikreddy/WorkScape)** &nbsp;·&nbsp;
-<samp>TypeScript &nbsp;·&nbsp; React</samp><br>
-Minimal productivity workspace built for focused task management and
-daily planning.
-
-**[Brain](https://github.com/ruthwwikreddy/brain)** &nbsp;·&nbsp;
-<samp>TypeScript</samp><br>
-A personal knowledge base for notes, ideas, experiments, and technical
-research.
-
-<br>
-
-<details>
-<summary>how this README is generated</summary>
-
-CRITICAL TEMPLATE & FORMAT REQUIREMENT:
-Follow this exact visual and structural hierarchy:
+### Activity
 
 <div align="center">
-
-# ruthwwikreddy
-
-**[One punchy, bold tagline explaining what the project is in clear technical terms.]**
-
-[One concise paragraph explaining what problem it solves and how it works based strictly on the repository files.]
-
-[Source](https://github.com/ruthwwikreddy/ruthwwikreddy) · Built by [Ruthwik Reddy](https://www.ruthwikreddy.live/)
-
-MIT licensed · [Key technical highlight]
-
+  <img src="./stats.svg" alt="Contributions in the last year" />
 </div>
 
----
+<br />
 
-## Table of contents
-
-1. [What ruthwwikreddy does](#1-what-ruthwwikreddy-does)
-2. [Architecture](#2-architecture)
-3. [Key Features](#3-key-features)
-4. [Prerequisites](#4-prerequisites)
-5. [Quick start](#5-quick-start)
-6. [Environment variables](#6-environment-variables)
-7. [Project Structure](#7-project-structure)
-8. [Known Limitations](#8-known-limitations)
-9. [Future Improvements](#9-future-improvements)
-10. [License and credits](#10-license-and-credits)
-
----
-
-## 1. What ruthwwikreddy does
-
-| Capability | Detail |
-|---|---|
-| [Feature 1] | [Fact-based detail derived from source code] |
-| [Feature 2] | [Fact-based detail derived from source code] |
-| [Feature 3] | [Fact-based detail derived from source code] |
-
-## 2. Architecture
-
-```
-[Clean ASCII diagram showing components, inputs, outputs, or data flow]
-```
-
-## 3. Key Features
-- [Feature 1]
-- [Feature 2]
-- [Feature 3]
-
-## 4. Prerequisites
-- [Runtime prerequisites like Node.js / Python / Browser]
-
-## 5. Quick start
-
-```bash
-git clone https://github.com/ruthwwikreddy/ruthwwikreddy.git
-cd ruthwwikreddy
-[Accurate install and run commands based on actual files present]
-```
-
-## 6. Environment variables
-[Table or code block showing required env vars with placeholders, or statement that none are required.]
-
-## 7. Project Structure
-```
-[Concise directory layout]
-```
-
-## 8. Known Limitations
-- [Factual limitations from the code]
-
-## 9. Future Improvements
-- [Practical next steps]
-
-## 10. License and credits
-
-Released under the **MIT License**.
-
-Designed and engineered by **[Ruthwik Reddy](https://www.ruthwikreddy.live/)** · [github.com/ruthwwikreddy/ruthwwikreddy](https://github.com/ruthwwikreddy/ruthwwikreddy)
-
-</details>
+<div align="center">
+  <sub>Hyderabad, India &nbsp;·&nbsp; <a href="https://ruthwikreddy.live/">ruthwikreddy.live</a></sub>
+</div>
